@@ -4,7 +4,6 @@ public class Menu {
     private Scanner scanner;
     private TesterEntrees tester;
     private boolean continuer = true;
-    private boolean modeIA;
 
     public Menu() {
         scanner = new Scanner(System.in);
